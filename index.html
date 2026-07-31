@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Management Dashboard</h1>
+        
+        <!-- Add/Update Student Section -->
+        <section>
+            <h2>Add/Update Student</h2>
+            <form id="studentForm">
+                <!-- Hidden input to store the ID when updating a student -->
+                <input type="hidden" id="studentId">
+                
+                <label for="studentName">Name:</label>
+                <input type="text" id="studentName" required>
+                
+                <label for="studentMajor">Major:</label>
+                <input type="text" id="studentMajor" required>
+                
+                <label for="studentGPA">GPA:</label>
+                <input type="number" id="studentGPA" step="0.01" min="0" max="4" required>
+                
+                <button type="submit" id="submitStudentButton">Add Student</button>
+                <button type="button" id="clearFormButton">Clear Form</button>
+            </form>
+        </section>
+
+        <!-- Search Section -->
+        <section>
+            <h2>Search Students</h2>
+            <input type="text" id="searchKeyword" placeholder="Search by name or major">
+            <button type="button" id="searchButton">Search</button>
+            <button type="button" id="clearSearchButton">Clear Search</button>
+        </section>
+
+        <!-- Student List Section -->
+        <section>
+            <h2>Student List</h2>
+            <div id="studentList">
+                <!-- Dynamic student cards will be injected here by script.js -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Links the JavaScript file required in the instructions -->
+    <script src="script.js"></script>
+</body>
+</html>

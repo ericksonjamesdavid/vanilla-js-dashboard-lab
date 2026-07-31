@@ -1,0 +1,140 @@
+body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background-color: #f4f7f6;
+        color: #333;
+        line-height: 1.6;
+    }
+    .container {
+        max-width: 900px;
+        margin: 30px auto;
+        background-color: #ffffff;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h1, h2 {
+        color: #2c3e50;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    section {
+        margin-bottom: 30px;
+        padding: 20px;
+        background-color: #fdfdfd;
+        border-radius: 6px;
+        border: 1px solid #e0e0e0;
+    }
+
+    form label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #555;
+    }
+
+    form input[type="text"],
+    form input[type="number"],
+    #searchKeyword {
+        width: calc(100% - 22px);
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+    button {
+        background-color: #3498db;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s ease;
+        margin-right: 10px;
+    }
+
+    button:hover {
+        background-color: #2980b9;
+    }
+
+    #clearFormButton {
+        background-color: #95a5a6;
+    }
+
+    #clearFormButton:hover {
+        background-color: #7f8c8d;
+    }
+
+    #searchButton {
+        background-color: #27ae60;
+    }
+
+    #searchButton:hover {
+        background-color: #229954;
+    }
+
+    #clearSearchButton {
+        background-color: #e67e22;
+    }
+
+    #clearSearchButton:hover {
+        background-color: #d35400;
+    }
+
+    .student-card {
+        background-color: #ecf0f1;
+        border: 1px solid #bdc3c7;
+        padding: 15px 20px;
+        margin-bottom: 15px;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .student-info h3 {
+        margin: 0 0 5px 0;
+        color: #34495e;
+    }
+
+    .student-info p {
+        margin: 0;
+        color: #666;
+    }
+
+    .student-actions button {
+        padding: 8px 15px;
+        font-size: 14px;
+        margin-left: 8px;
+    }
+
+    .student-actions .edit-button {
+        background-color: #f1c40f;
+    }
+
+    .student-actions .edit-button:hover {
+        background-color: #f39c12;
+    }
+
+    .student-actions .delete-button {
+        background-color: #e74c3c;
+    }
+
+    .student-actions .delete-button:hover {
+        background-color: #c0392b;
+    }
+
+    #submitStudentButton.update-mode {
+        background-color: #1abc9c;
+    }
+    #submitStudentButton.update-mode:hover {
+        background-color: #16a085;
+    }
